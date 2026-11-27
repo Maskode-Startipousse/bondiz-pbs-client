@@ -11,7 +11,7 @@ git clone https://github.com/Maskode-Startipousse/bondiz-pbs-client.git
 cd bondiz-pbs-client && sudo bash install.sh
 ```
 
-Puis, avec le jeton API de **cette** VM (`bondiz-backup@pbs!<nom-vm>`, « Privilege Separation » décochée) :
+Puis, avec le jeton API de **cette** VM (`bondiz-backup@pbs!<nom-vm>`). Dans PBS, un jeton n'hérite pas des droits de son utilisateur : donne-lui `DatastoreBackup` sur `/datastore/bondiz` (*Datastore > bondiz > Permissions > Add > API Token Permission*).
 
 ```bash
 sudo nano /etc/bondiz-backup.env        # secret du jeton + empreinte PBS
